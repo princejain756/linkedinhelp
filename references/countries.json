@@ -1,0 +1,446 @@
+{
+  "countries": [
+    {
+      "id": "india",
+      "code": "IN",
+      "name": "India",
+      "regulator_name": "National Consumer Helpline (NCH) / Grievance Appellate Committee (GAC)",
+      "regulator_short": "NCH + GAC",
+      "law": "IT Rules 2021, Rule 3(2) and Rule 4(8)",
+      "x_handles": "@LinkedInHelp @LinkedIn @consaff @jagograhakjago",
+      "filing_tip": "File on NCH under Agency / Miscellaneous Services -> Unsatisfactory redressal to get a docket number, then escalate to GAC under IT Rules 2021 if needed.",
+      "portals": [
+        {
+          "label": "National Consumer Helpline (NCH)",
+          "url": "https://consumerhelpline.gov.in",
+          "note": "Primary grievance portal that issues a formal docket number"
+        },
+        {
+          "label": "Grievance Appellate Committee (GAC)",
+          "url": "https://gac.gov.in",
+          "note": "Statutory appeal under IT Rules 2021 Rule 3(2) and Rule 4(8)"
+        },
+        {
+          "label": "LinkedIn Global Appeal Form (TS-F-APPEAL)",
+          "url": "https://www.linkedin.com/help/linkedin/ask/TS-F-APPEAL",
+          "note": "Internal written appeal record"
+        },
+        {
+          "label": "LinkedIn India Grievance Officer (LGO)",
+          "url": "https://www.linkedin.com/help/linkedin/ask/LGO",
+          "note": "Regional grievance officer escalation"
+        }
+      ]
+    },
+    {
+      "id": "france",
+      "code": "FR",
+      "name": "France",
+      "regulator_name": "ARCOM / CNIL (France)",
+      "regulator_short": "ARCOM + CNIL",
+      "law": "EU Digital Services Act (DSA) and GDPR Article 22",
+      "x_handles": "@LinkedInHelp @LinkedIn @arcom_fr @CNIL",
+      "filing_tip": "Use ARCOM for EU DSA platform moderation complaints and CNIL for automated decision and personal data access rights under GDPR.",
+      "portals": [
+        {
+          "label": "ARCOM (DSA Enforcement)",
+          "url": "https://www.arcom.fr/",
+          "note": "France Digital Services Coordinator"
+        },
+        {
+          "label": "CNIL (Data Protection)",
+          "url": "https://www.cnil.fr/",
+          "note": "Automated decision and GDPR rights"
+        },
+        {
+          "label": "LinkedIn Global Appeal Form (TS-F-APPEAL)",
+          "url": "https://www.linkedin.com/help/linkedin/ask/TS-F-APPEAL",
+          "note": "Internal written appeal record"
+        },
+        {
+          "label": "LinkedIn Regional Form (LGO)",
+          "url": "https://www.linkedin.com/help/linkedin/ask/LGO",
+          "note": "Secondary internal written record"
+        }
+      ]
+    },
+    {
+      "id": "spain",
+      "code": "ES",
+      "name": "Spain",
+      "regulator_name": "CNMC / AEPD (Spain)",
+      "regulator_short": "CNMC + AEPD",
+      "law": "EU Digital Services Act (DSA) and GDPR",
+      "x_handles": "@LinkedInHelp @LinkedIn @CNMC_ES @AEPD_es",
+      "filing_tip": "File platform restriction complaints through CNMC's electronic office and automated-decision data complaints with AEPD.",
+      "portals": [
+        {
+          "label": "CNMC Electronic Office",
+          "url": "https://sede.cnmc.gob.es/",
+          "note": "Spain Digital Services Coordinator"
+        },
+        {
+          "label": "AEPD (Data Protection Agency)",
+          "url": "https://www.aepd.es/",
+          "note": "GDPR and automated profiling complaints"
+        },
+        {
+          "label": "LinkedIn Global Appeal Form (TS-F-APPEAL)",
+          "url": "https://www.linkedin.com/help/linkedin/ask/TS-F-APPEAL",
+          "note": "Internal written appeal record"
+        },
+        {
+          "label": "LinkedIn Regional Form (LGO)",
+          "url": "https://www.linkedin.com/help/linkedin/ask/LGO",
+          "note": "Secondary internal written record"
+        }
+      ]
+    },
+    {
+      "id": "eu",
+      "code": "EU",
+      "name": "European Union (27 Countries)",
+      "regulator_name": "EU Digital Services Coordinator (DSA)",
+      "regulator_short": "DSA Coordinator",
+      "law": "EU Digital Services Act (Articles 20 and 21)",
+      "x_handles": "@LinkedInHelp @LinkedIn @EU_Commission",
+      "filing_tip": "Every EU resident can contest wrongful account restrictions via certified out-of-court dispute bodies and their national Digital Services Coordinator.",
+      "portals": [
+        {
+          "label": "EU Digital Services Coordinators Directory",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/dsa-dscs",
+          "note": "Official coordinator list for all 27 member states"
+        },
+        {
+          "label": "EU Out-of-Court Dispute Settlement Bodies",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/dsa-out-of-court-dispute-settlement",
+          "note": "Independent DSA moderation review bodies"
+        },
+        {
+          "label": "LinkedIn Global Appeal Form (TS-F-APPEAL)",
+          "url": "https://www.linkedin.com/help/linkedin/ask/TS-F-APPEAL",
+          "note": "Internal written appeal record"
+        },
+        {
+          "label": "LinkedIn Regional Form (LGO)",
+          "url": "https://www.linkedin.com/help/linkedin/ask/LGO",
+          "note": "Secondary internal written record"
+        }
+      ]
+    },
+    {
+      "id": "germany",
+      "code": "DE",
+      "name": "Germany",
+      "regulator_name": "Bundesnetzagentur (BNetzA) / BfDI",
+      "regulator_short": "BNetzA + BfDI",
+      "law": "EU Digital Services Act, DDG, and GDPR",
+      "x_handles": "@LinkedInHelp @LinkedIn @bnetza",
+      "filing_tip": "Bundesnetzagentur serves as Germany's Digital Services Coordinator; pair with BfDI or your state data protection commissioner for automated decisions.",
+      "portals": [
+        {
+          "label": "Bundesnetzagentur (DSA Portal)",
+          "url": "https://www.bundesnetzagentur.de/",
+          "note": "Germany Digital Services Coordinator"
+        },
+        {
+          "label": "BfDI (Federal Data Protection Commissioner)",
+          "url": "https://www.bfdi.bund.de/",
+          "note": "Data rights and automated decision complaints"
+        },
+        {
+          "label": "LinkedIn Global Appeal Form (TS-F-APPEAL)",
+          "url": "https://www.linkedin.com/help/linkedin/ask/TS-F-APPEAL",
+          "note": "Internal written appeal record"
+        }
+      ]
+    },
+    {
+      "id": "ireland",
+      "code": "IE",
+      "name": "Ireland",
+      "regulator_name": "Coimisiun na Mean / DPC (Ireland)",
+      "regulator_short": "CnaM + DPC",
+      "law": "EU Digital Services Act and GDPR (LinkedIn EU HQ)",
+      "x_handles": "@LinkedInHelp @LinkedIn @CnaM_ie @DPCIreland",
+      "filing_tip": "LinkedIn Ireland Unlimited Company is LinkedIn's EU data controller, making Coimisiun na Mean and the Irish DPC directly relevant for EU cases.",
+      "portals": [
+        {
+          "label": "Coimisiun na Mean",
+          "url": "https://www.cnam.ie/",
+          "note": "Ireland Digital Services Coordinator"
+        },
+        {
+          "label": "Data Protection Commission (DPC)",
+          "url": "https://www.dataprotection.ie/",
+          "note": "Lead EU GDPR authority for LinkedIn Ireland"
+        },
+        {
+          "label": "LinkedIn Global Appeal Form (TS-F-APPEAL)",
+          "url": "https://www.linkedin.com/help/linkedin/ask/TS-F-APPEAL",
+          "note": "Internal written appeal record"
+        }
+      ]
+    },
+    {
+      "id": "italy",
+      "code": "IT",
+      "name": "Italy",
+      "regulator_name": "AGCOM / Garante Privacy (Italy)",
+      "regulator_short": "AGCOM + Garante",
+      "law": "EU Digital Services Act and GDPR",
+      "x_handles": "@LinkedInHelp @LinkedIn @AGCOMunica @GarantePrivacy",
+      "filing_tip": "Submit platform moderation issues to AGCOM as Italy's Digital Services Coordinator and automated-decision data complaints to Garante Privacy.",
+      "portals": [
+        {
+          "label": "AGCOM (DSA Coordinator)",
+          "url": "https://www.agcom.it/",
+          "note": "Italy Digital Services Coordinator"
+        },
+        {
+          "label": "Garante per la protezione dei dati personali",
+          "url": "https://www.garanteprivacy.it/",
+          "note": "Italian data protection authority"
+        },
+        {
+          "label": "LinkedIn Global Appeal Form (TS-F-APPEAL)",
+          "url": "https://www.linkedin.com/help/linkedin/ask/TS-F-APPEAL",
+          "note": "Internal written appeal record"
+        }
+      ]
+    },
+    {
+      "id": "netherlands",
+      "code": "NL",
+      "name": "Netherlands",
+      "regulator_name": "ACM / Autoriteit Persoonsgegevens",
+      "regulator_short": "ACM + AP",
+      "law": "EU Digital Services Act and GDPR",
+      "x_handles": "@LinkedInHelp @LinkedIn @ACM_nl @AP_nl",
+      "filing_tip": "ACM handles Digital Services Act oversight in the Netherlands; Autoriteit Persoonsgegevens handles GDPR automated decision complaints.",
+      "portals": [
+        {
+          "label": "ACM (Authority for Consumers and Markets)",
+          "url": "https://www.acm.nl/",
+          "note": "Netherlands Digital Services Coordinator"
+        },
+        {
+          "label": "Autoriteit Persoonsgegevens",
+          "url": "https://www.autoriteitpersoonsgegevens.nl/",
+          "note": "Dutch data protection authority"
+        },
+        {
+          "label": "LinkedIn Global Appeal Form (TS-F-APPEAL)",
+          "url": "https://www.linkedin.com/help/linkedin/ask/TS-F-APPEAL",
+          "note": "Internal written appeal record"
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "code": "US",
+      "name": "United States",
+      "regulator_name": "FTC / State Attorney General / California AG",
+      "regulator_short": "FTC + State AG",
+      "law": "Federal and State Consumer Protection Statutes",
+      "x_handles": "@LinkedInHelp @LinkedIn @FTC",
+      "filing_tip": "File a short factual report with the FTC and your State AG. California is LinkedIn's home state, so include the California AG consumer portal as well.",
+      "portals": [
+        {
+          "label": "FTC ReportFraud Portal",
+          "url": "https://reportfraud.ftc.gov/",
+          "note": "Federal Trade Commission complaint record"
+        },
+        {
+          "label": "NAAG State Attorney General Directory",
+          "url": "https://www.naag.org/find-my-ag/",
+          "note": "Find your state's consumer protection office"
+        },
+        {
+          "label": "California Attorney General",
+          "url": "https://oag.ca.gov/contact/consumer-complaint-against-business-or-company",
+          "note": "LinkedIn home state consumer division"
+        },
+        {
+          "label": "LinkedIn Global Appeal Form (TS-F-APPEAL)",
+          "url": "https://www.linkedin.com/help/linkedin/ask/TS-F-APPEAL",
+          "note": "Internal written appeal record"
+        }
+      ]
+    },
+    {
+      "id": "uk",
+      "code": "UK",
+      "name": "United Kingdom",
+      "regulator_name": "Information Commissioner's Office (ICO)",
+      "regulator_short": "ICO",
+      "law": "UK GDPR",
+      "x_handles": "@LinkedInHelp @LinkedIn @ICOnews",
+      "filing_tip": "Request human review directly from LinkedIn first and save confirmation emails before lodging a complaint with the ICO under UK GDPR.",
+      "portals": [
+        {
+          "label": "ICO Make a Complaint",
+          "url": "https://ico.org.uk/make-a-complaint/",
+          "note": "UK data protection and automated decision review"
+        },
+        {
+          "label": "LinkedIn Global Appeal Form (TS-F-APPEAL)",
+          "url": "https://www.linkedin.com/help/linkedin/ask/TS-F-APPEAL",
+          "note": "Internal written appeal record"
+        },
+        {
+          "label": "LinkedIn Regional Form (LGO)",
+          "url": "https://www.linkedin.com/help/linkedin/ask/LGO",
+          "note": "Secondary internal written record"
+        }
+      ]
+    },
+    {
+      "id": "australia",
+      "code": "AU",
+      "name": "Australia",
+      "regulator_name": "eSafety Commissioner / OAIC",
+      "regulator_short": "eSafety + OAIC",
+      "law": "Privacy Act 1988 and Online Safety Act",
+      "x_handles": "@LinkedInHelp @LinkedIn @eSafetyOffice @OAICgov",
+      "filing_tip": "Submit online platform issues through eSafety and personal information or automated account complaints through OAIC.",
+      "portals": [
+        {
+          "label": "eSafety Commissioner",
+          "url": "https://www.esafety.gov.au/report",
+          "note": "Australian online safety reporting portal"
+        },
+        {
+          "label": "OAIC (Privacy Complaints)",
+          "url": "https://www.oaic.gov.au/",
+          "note": "Office of the Australian Information Commissioner"
+        },
+        {
+          "label": "LinkedIn Global Appeal Form (TS-F-APPEAL)",
+          "url": "https://www.linkedin.com/help/linkedin/ask/TS-F-APPEAL",
+          "note": "Internal written appeal record"
+        }
+      ]
+    },
+    {
+      "id": "canada",
+      "code": "CA",
+      "name": "Canada",
+      "regulator_name": "OPC / Competition Bureau Canada",
+      "regulator_short": "OPC + Comp. Bureau",
+      "law": "PIPEDA",
+      "x_handles": "@LinkedInHelp @LinkedIn @PrivacyPrivee",
+      "filing_tip": "Save proof of internal appeals and ID verification before submitting a complaint to the Office of the Privacy Commissioner of Canada.",
+      "portals": [
+        {
+          "label": "OPC Report a Concern",
+          "url": "https://www.priv.gc.ca/en/report-a-concern/",
+          "note": "PIPEDA personal data complaint portal"
+        },
+        {
+          "label": "Competition Bureau Canada",
+          "url": "https://competition-bureau.canada.ca/en/contact-competition-bureau-canada/complaint-form",
+          "note": "Consumer complaint form"
+        },
+        {
+          "label": "LinkedIn Global Appeal Form (TS-F-APPEAL)",
+          "url": "https://www.linkedin.com/help/linkedin/ask/TS-F-APPEAL",
+          "note": "Internal written appeal record"
+        }
+      ]
+    },
+    {
+      "id": "brazil",
+      "code": "BR",
+      "name": "Brazil",
+      "regulator_name": "ANPD / Consumidor.gov.br",
+      "regulator_short": "ANPD + Consumidor.gov.br",
+      "law": "LGPD (Law No. 13.709/2018)",
+      "x_handles": "@LinkedInHelp @LinkedIn @ANPDgov",
+      "filing_tip": "File a consumer ticket on Consumidor.gov.br for a tracked deadline, and reference LGPD Article 20 when requesting human review of automated decisions with ANPD.",
+      "portals": [
+        {
+          "label": "Consumidor.gov.br",
+          "url": "https://www.consumidor.gov.br/",
+          "note": "Official Brazilian consumer resolution portal"
+        },
+        {
+          "label": "ANPD (Data Protection Authority)",
+          "url": "https://www.gov.br/anpd/pt-br",
+          "note": "LGPD automated decision rights"
+        },
+        {
+          "label": "LinkedIn Global Appeal Form (TS-F-APPEAL)",
+          "url": "https://www.linkedin.com/help/linkedin/ask/TS-F-APPEAL",
+          "note": "Internal written appeal record"
+        }
+      ]
+    },
+    {
+      "id": "singapore",
+      "code": "SG",
+      "name": "Singapore",
+      "regulator_name": "Personal Data Protection Commission (PDPC)",
+      "regulator_short": "PDPC",
+      "law": "PDPA (Singapore)",
+      "x_handles": "@LinkedInHelp @LinkedIn @PDPC_SG",
+      "filing_tip": "Keep your written LinkedIn appeal dates ready and submit a factual data protection enquiry or complaint with PDPC.",
+      "portals": [
+        {
+          "label": "PDPC Singapore",
+          "url": "https://www.pdpc.gov.sg/",
+          "note": "Personal Data Protection Commission portal"
+        },
+        {
+          "label": "LinkedIn Global Appeal Form (TS-F-APPEAL)",
+          "url": "https://www.linkedin.com/help/linkedin/ask/TS-F-APPEAL",
+          "note": "Internal written appeal record"
+        }
+      ]
+    },
+    {
+      "id": "uae",
+      "code": "AE",
+      "name": "United Arab Emirates",
+      "regulator_name": "TDRA (UAE)",
+      "regulator_short": "TDRA",
+      "law": "UAE Personal Data Protection Law",
+      "x_handles": "@LinkedInHelp @LinkedIn @tdrauae",
+      "filing_tip": "Document internal LinkedIn appeals and ID verification timestamps clearly before escalating to TDRA.",
+      "portals": [
+        {
+          "label": "TDRA Official Portal",
+          "url": "https://tdra.gov.ae/",
+          "note": "Telecommunications and Digital Government Regulatory Authority"
+        },
+        {
+          "label": "LinkedIn Global Appeal Form (TS-F-APPEAL)",
+          "url": "https://www.linkedin.com/help/linkedin/ask/TS-F-APPEAL",
+          "note": "Internal written appeal record"
+        }
+      ]
+    },
+    {
+      "id": "universal",
+      "code": "ALL",
+      "name": "Any Other Country",
+      "regulator_name": "Your National Consumer or Data Protection Authority",
+      "regulator_short": "Universal Rule",
+      "law": "Local Consumer Protection or Data Privacy Law",
+      "x_handles": "@LinkedInHelp @LinkedIn",
+      "filing_tip": "Search '[Your Country] consumer protection portal' or '[Your Country] data protection authority', file a short factual complaint, and save the docket number.",
+      "portals": [
+        {
+          "label": "LinkedIn Global Appeal Form (TS-F-APPEAL)",
+          "url": "https://www.linkedin.com/help/linkedin/ask/TS-F-APPEAL",
+          "note": "Primary written appeal record"
+        },
+        {
+          "label": "LinkedIn Grievance Officer Form (LGO)",
+          "url": "https://www.linkedin.com/help/linkedin/ask/LGO",
+          "note": "Secondary regional escalation form"
+        }
+      ]
+    }
+  ]
+}
